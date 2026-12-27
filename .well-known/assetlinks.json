@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.dinosaurtrex.euclidvr",
+   "sha256_cert_fingerprints": [
+    "99:6D:A9:F7:11:62:3B:92:7D:A4:0C:46:E5:C4:82:55:EA:7B:CB:A8:94:02:90:8C:EF:4A:9D:29:FA:4C:A2:91"
+   ]
+  }
+ }
+]
